@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="960" height="640" aria-label="Lullock moon dial puzzle"></canvas>
+  <div id="dim-veil" aria-hidden="true"></div>
+
+  <section id="begin-screen" class="screen">
+    <p class="eyebrow">a slow puzzle for switching off</p>
+    <h1>Lullock</h1>
+    <p class="lede">Turn the moon dial, one gentle piece at a time.<br>
+    As each star settles, the night grows darker and quieter,<br>
+    until there is nothing left but breathing.</p>
+    <p class="hint">Drag the moon in a slow circle &middot; no score &middot; no timer &middot; no hurry</p>
+    <button id="begin-button" type="button">Begin the night</button>
+    <p class="small">Sound is soft and starts only when you begin. Headphones optional.</p>
+  </section>
+
+  <section id="play-hud" class="screen hidden">
+    <p id="whisper" class="whisper">Turn the moon until its light meets the glowing star.</p>
+    <div id="settled-stars" aria-label="stars settled"></div>
+    <p class="tiny">Drag slowly &middot; the moon follows your hand</p>
+  </section>
+
+  <section id="breath-screen" class="screen hidden">
+    <div id="breath-circle" aria-hidden="true"></div>
+    <p id="breath-word" class="breath-word">breathe in&hellip;</p>
+    <p id="breath-count" class="breath-count">breath one of three</p>
+    <p class="tiny">Let your shoulders drop. Nothing else is needed tonight.</p>
+  </section>
+
+  <section id="goodnight-screen" class="screen hidden">
+    <p class="eyebrow">the night is settled</p>
+    <h2>Good night.</h2>
+    <p class="lede">Five stars tucked in. The room is dark, the sound is gone.<br>
+    Close the tab whenever you are ready &mdash; or just drift off.</p>
+    <button id="again-button" type="button">Another quiet night</button>
+  </section>
+
+  <p id="stage-caption">Lullock &middot; one slow puzzle &middot; five stars &middot; then breathing</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
